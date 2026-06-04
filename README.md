@@ -100,7 +100,9 @@ eksctl upgrade nodegroup \
   --cluster upgrade-lab \
   --name workers
 ```
-or ```bash
+### or
+
+```bash
 aws eks update-nodegroup-version \
   --cluster-name upgrade-lab \
   --nodegroup-name workers
